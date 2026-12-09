@@ -12,10 +12,9 @@ const api = axios.create({
     timeout: 30000
 });
 
-// Attach JWT token to requests
+// Attach JWT token to protected requests
 api.interceptors.request.use(
     (config) => {
-
         const token = sessionStorage.getItem("accessToken");
 
         if (token) {
@@ -24,8 +23,25 @@ api.interceptors.request.use(
 
         return config;
     },
-
     (error) => Promise.reject(error)
+);
+
+// Handle API response errors
+api.interceptors.response.use(
+    (response) => response,
+    (error) => {
+        if (error.response) {
+            console.error(
+                "API Error:",
+                error.response.status,
+                error.response.data
+            );
+        } else {
+            console.error("Network Error:", error.message);
+        }
+
+        return Promise.reject(error);
+    }
 );
 
 export default api;
