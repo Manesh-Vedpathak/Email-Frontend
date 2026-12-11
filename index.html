@@ -1,39 +1,78 @@
-<!doctype html>
+
+<!DOCTYPE html>
 <html lang="en">
-  <head>
+
+<head>
     <meta charset="UTF-8" />
 
     <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1.0"
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
     />
+
+    <meta name="color-scheme" content="light" />
+
+    <meta name="theme-color" content="#FFFFFF" />
 
     <meta
-      name="theme-color"
-      content="#f5f7fc"
+        name="description"
+        content="EmailAuth - Secure Email Authentication System with OTP verification and account management."
     />
+
+    <meta name="application-name" content="EmailAuth" />
+
+    <meta name="apple-mobile-web-app-title" content="EmailAuth" />
+
+    <meta name="mobile-web-app-capable" content="yes" />
+
+    <meta name="apple-mobile-web-app-capable" content="yes" />
 
     <meta
-      name="description"
-      content="AuthSpace - Secure Authentication, OTP Verification and Password Recovery."
+        name="apple-mobile-web-app-status-bar-style"
+        content="default"
     />
 
-    <!-- Disable favicon -->
+    <!-- Browser Icon -->
     <link
-  rel="icon"
-  type="image/svg+xml"
-  href="/favicon.svg?v=3"
-/>
+        rel="icon"
+        type="image/png"
+        sizes="64x64"
+        href="/email-favicon.png"
+    />
 
-    <title>AuthSpace | Secure Access</title>
-  </head>
+    <!-- Android App Icon -->
+    <link
+        rel="icon"
+        type="image/png"
+        sizes="192x192"
+        href="/email-logo192.png"
+    />
 
-  <body>
+    <!-- Apple Touch Icon -->
+    <link
+        rel="apple-touch-icon"
+        href="/email-logo192.png"
+    />
+
+    <!-- PWA Manifest -->
+    <link
+        rel="manifest"
+        href="/manifest.json"
+    />
+
+    <title>EmailAuth - Email Authentication System</title>
+
+</head>
+
+<body>
+
     <div id="root"></div>
 
     <script
-      type="module"
-      src="/src/main.jsx"
+        type="module"
+        src="/src/main.jsx"
     ></script>
-  </body>
+
+</body>
+
 </html>
